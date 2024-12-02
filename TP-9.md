@@ -1,7 +1,7 @@
 1. [Fraction_implementer.py](https://github.com/SaadKzs/DevTp7-9/blob/main/Fraction_implementer.py) : Classe de tests implémentant les valeurs du tableau excel
 
 
-2. [Tableau_excell](https://github.com/SaadKzs/DevTp7-9/blob/main/tests_unitaire.xlsx) : tableau excell de la class
+2. [Tableau_excell](https://github.com/SaadKzs/DevTp7-9/blob/main/tests_fraction.xlsx) : tableau excell de la class
 
 3. [analyse_coverage.txt](https://github.com/SaadKzs/DevTp7-9/blob/main/analyse_coverage.txt) : analyse du coverage 
 
