@@ -5,7 +5,6 @@
 
 3. [Analyse_Coverage](https://github.com/SaadKzs/DevTp7-9/wiki/Analyse_coverage.txt): analyse du coverage 
 
-4. [fauteCorrection.txt](https://github.com/SaadKzs/DevTp7-9/blob/main/fauteCorrection.txt) : faute faire en testant 
 
 5. [index.html](https://github.com/SaadKzs/DevTp7-9/blob/main/index.html) : site qui renvoie vers les infos detaille du coverage 
 
