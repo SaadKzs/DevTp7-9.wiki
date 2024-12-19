@@ -3,7 +3,7 @@
 
 2. [Tableau_excell](https://github.com/SaadKzs/DevTp7-9/blob/main/tests_unitaires.xlsx): tableau excell de la class
 
-3. [analyse_coverage.txt](https://github.com/SaadKzs/DevTp7-9/blob/main/analyse_coverage.txt) : analyse du coverage 
+3. [https://github.com/SaadKzs/DevTp7-9/wiki/Analyse_coverage.txt](Analyse_coverage): analyse du coverage 
 
 4. [fauteCorrection.txt](https://github.com/SaadKzs/DevTp7-9/blob/main/fauteCorrection.txt) : faute faire en testant 
 
